@@ -19,7 +19,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/IEEE_&_Springer-health_AI-1a5f7a?style=flat-square" alt="IEEE Springer" />
   <img src="https://img.shields.io/badge/First_author-osteoporosis_DL-12233a?style=flat-square" alt="First author" />
-  <img src="https://img.shields.io/badge/Peer_reviews-23-8b6914?style=flat-square" alt="23 reviews" />
+  <img src="https://img.shields.io/badge/Peer_reviews-24-8b6914?style=flat-square" alt="24 reviews" />
   <img src="https://img.shields.io/badge/RAG_·_LangGraph_·_MCP-production-1a5f7a?style=flat-square" alt="Production AI" />
   <img src="https://img.shields.io/badge/EHR_Risk_Framework-open_software-12233a?style=flat-square" alt="EHR Risk Framework" />
   <img src="https://img.shields.io/badge/AWS-Solutions_Architect-8b6914?style=flat-square" alt="AWS" />
@@ -116,11 +116,11 @@ Roles match publisher author lists. Full formatting on the [personal page](https
 
 ## Peer review service
 
-**23 completed** reviews. **8** are Web of Science (Clarivate) verified on the researcher profile.
+**24 completed** reviews. **8** are Web of Science (Clarivate) verified on the researcher profile.
 
 - *Biomedical Physics &amp; Engineering Express* (IOP) — 3 · Clarivate Vovoxjz4, fYL4oLXU, TYwFtCpm  
 - *PLOS ONE* — 3 · Clarivate k2QCAslj, mCZNwOXY + PLOS source  
-- *Journal of Medical Internet Research* / JMIR — 2 · ms#116115 (JMIR 5008269) · Clarivate FlrH7boG  
+- *Journal of Medical Internet Research* / JMIR — 3 · ms#116115, ms#117058 · Clarivate FlrH7boG  
 - *Machine Learning: Health* — 1 · Clarivate OJXHjYRS  
 - *Journal of Experimental and Theoretical Artificial Intelligence* — 1 · Clarivate U7sarx68  
 - *Journal of Robotics and Intelligent Systems* — 1  
