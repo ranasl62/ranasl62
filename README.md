@@ -97,6 +97,7 @@ Roles match publisher author lists. Full formatting on the [personal page](https
 | First author | Hybrid DL for knee osteoporosis (CNN + multimodal LLM) | IEEE ICSADL 2026 · [doi](https://doi.org/10.1109/ICSADL67539.2026.11451868) |
 | Co-author | CRuSE-Heart: risk-controlled selective ensembles | Springer *Discover AI* 2026 · [doi](https://doi.org/10.1007/s44163-026-01378-x) |
 | Co-author | Feature-weighted calibrated tabular explainable AI for heart disease prediction | Springer *Discover AI* 6, 1642 (2026), published 25 October 2026 · [doi](https://doi.org/10.1007/s44163-026-02360-3) |
+| Co-author | Handcrafted features + tuned XGBoost for brain tumor MRI | *Engineering Reports* 2026 · [doi](https://doi.org/10.1002/eng2.71189) |
 | Co-author | Colorectal cancer image classification | IEEE ICSADL 2026 · [doi](https://doi.org/10.1109/ICSADL67539.2026.11452002) |
 | Co-author | Diabetic retinopathy ensemble classification | IEEE ICARC 2026 · [doi](https://doi.org/10.1109/ICARC68737.2026.11453518) |
 | Co-author | Alzheimer’s stage classification (transfer learning) | IEEE AISEI 2026 · [doi](https://doi.org/10.1109/AISEI68628.2026.11572889) |
@@ -109,7 +110,7 @@ Roles match publisher author lists. Full formatting on the [personal page](https
 | Co-author | Alzheimer’s multimodal brain imaging | ICEFronT 2026 · *accepted* |
 | Lead author | EHR early detection &amp; clinical risk (book) | ISBN 978-984-29284-1-3 |
 
-*Under review (not yet published):* brain-tumor XGBoost (Elsevier ESWA); CNN/GNN brain-tumor MRI (Elsevier *Healthcare Analytics*).
+*Under review (not yet published):* CNN/GNN brain-tumor MRI (Elsevier *Healthcare Analytics*).
 
 ---
 
