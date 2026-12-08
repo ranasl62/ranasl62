@@ -367,6 +367,33 @@ a:focus-visible,
   margin-right: 6px;
   vertical-align: 1px;
 }
+.id-tags {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-left: 4px;
+  vertical-align: middle;
+}
+a.id-tag {
+  display: inline-block;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1.2;
+  color: #1f3a4d;
+  background: #eef3f7;
+  border: 1px solid #c5d3de;
+  border-radius: 4px;
+  padding: 3px 8px;
+  text-decoration: none;
+  vertical-align: middle;
+}
+a.id-tag:hover {
+  color: #0f3349;
+  background: #e2eaf1;
+  border-color: #9eb3c4;
+}
 .pubs {
   list-style: none;
   padding-left: 0;
