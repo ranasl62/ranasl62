@@ -153,7 +153,7 @@ High-traffic recharge microservices · QR payments, Kafka, ELK, eKYC · Employee
 | **M.S. Computer Science** | Maharishi International University · 2023–2025 · GPA 3.93/4.00 |
 | **B.S. CSE** | Southeast University, Dhaka · 2015–2019 · GPA 3.97/4.00 |
 | **Certifications** | AWS Solutions Architect – Associate · Johns Hopkins health informatics · IBM/Coursera RAG &amp; MCP agents · Hugging Face AI Agents Fundamentals |
-| **Memberships** | IEEE Professional Member · ACC Affiliate · AMIA · ACAIM · HIMSS Digital |
+| **Memberships** | IEEE Professional Member · AMIA · ACAIM · HIMSS Digital |
 | **Awards** | SSL Employee of the Month (2020) · ACM ICPC Dhaka (2018) · NCPC MBSTU (2017) |
 
 ---
