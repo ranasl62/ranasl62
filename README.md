@@ -152,7 +152,7 @@ High-traffic recharge microservices · QR payments, Kafka, ELK, eKYC · Employee
 |--|--|
 | **M.S. Computer Science** | Maharishi International University · 2023–2025 · GPA 3.93/4.00 |
 | **B.S. CSE** | Southeast University, Dhaka · 2015–2019 · GPA 3.97/4.00 |
-| **Certifications** | AWS Solutions Architect – Associate · [Microsoft/Coursera Risk and Security Strategy](https://www.coursera.org/account/accomplishments/verify/RDEMXR591FHV) · Johns Hopkins health informatics · IBM/Coursera RAG &amp; MCP agents · Hugging Face AI Agents Fundamentals |
+| **NIW certificate exhibits** | [Microsoft/Coursera Risk and Security Strategy](certs/microsoft-coursera-risk-and-security-strategy.pdf) ([verify](https://www.coursera.org/account/accomplishments/verify/RDEMXR591FHV)) · [Nature Focus on Peer Review](certs/nature-masterclasses-focus-on-peer-review.pdf) · [Elsevier Fundamentals of peer review](certs/elsevier-fundamentals-of-peer-review.pdf) · [Elsevier GenAI research evaluation](certs/elsevier-generative-ai-research-evaluation.pdf) · [ICISSC 2026 reviewer](certs/icissc-2026-peer-reviewer-certificate.jpeg) |
 | **Memberships** | IEEE Professional Member · AMIA · ACAIM · HIMSS Digital |
 | **Awards** | SSL Employee of the Month (2020) · ACM ICPC Dhaka (2018) · NCPC MBSTU (2017) |
 
