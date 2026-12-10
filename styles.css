@@ -346,6 +346,39 @@ a:focus-visible,
 .card li, .job li { margin-bottom: 5px; font-size: 0.95rem; }
 .card p { margin: 0; font-size: 0.95rem; color: #2c3640; }
 .note { color: var(--muted); font-size: 0.88rem; margin: 8px 0 0 !important; }
+.cert-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  margin-top: 10px;
+}
+.cert-tile {
+  display: block;
+  background: var(--card);
+  border: 1px solid var(--line);
+  text-decoration: none;
+  color: inherit;
+  overflow: hidden;
+}
+.cert-tile:hover { border-color: var(--accent); }
+.cert-tile img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: top center;
+  background: #eef2f6;
+}
+.cert-caption {
+  display: block;
+  padding: 10px 12px 12px;
+  font-size: 0.88rem;
+  color: var(--ink);
+  line-height: 1.35;
+}
+.cert-meta { font-size: 0.82rem; }
+.cert-meta a { pointer-events: auto; }
 .links { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 10px !important; }
 .sub {
   font-size: 0.92rem;
@@ -586,6 +619,7 @@ html.engage-open {
 @media (max-width: 800px) {
   .metrics { grid-template-columns: repeat(2, 1fr); }
   .grid-2 { grid-template-columns: 1fr; }
+  .cert-grid { grid-template-columns: 1fr; }
   .contact { columns: 1; }
   .nav-btn { display: inline-block; }
   .nav {
