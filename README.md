@@ -116,12 +116,12 @@ Roles match publisher author lists. Full formatting on the [personal page](https
 
 ## Peer review service
 
-**24 completed** reviews. **8** are Web of Science (Clarivate) verified on the researcher profile.
+**25 completed** reviews. **8** are Web of Science (Clarivate) verified on the researcher profile.
 
 - *Biomedical Physics &amp; Engineering Express* (IOP) — 3 · Clarivate Vovoxjz4, fYL4oLXU, TYwFtCpm  
 - *PLOS ONE* — 3 · Clarivate k2QCAslj, mCZNwOXY + PLOS source  
 - *Journal of Medical Internet Research* / JMIR — 3 · ms#116115, ms#117058 · Clarivate FlrH7boG  
-- *Machine Learning: Health* — 1 · Clarivate OJXHjYRS  
+- *Machine Learning: Health* (IOP) — 2 · ms# MLHEALTH-100225 · Clarivate OJXHjYRS  
 - *Journal of Experimental and Theoretical Artificial Intelligence* — 1 · Clarivate U7sarx68  
 - *Journal of Robotics and Intelligent Systems* — 1  
 - *International Journal of Public Health Practice and Promotion* — 1  
