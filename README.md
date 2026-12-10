@@ -125,11 +125,11 @@ Roles match publisher author lists. Full formatting on the [personal page](https
 - *Journal of Experimental and Theoretical Artificial Intelligence* — 1 · Clarivate U7sarx68  
 - *Journal of Robotics and Intelligent Systems* — 1  
 - *International Journal of Public Health Practice and Promotion* — 1  
-- HIS 2026 · aiHealth 2026 · ICISSC 2026 — 1 each  
+- HIS 2026 · aiHealth 2026 · [ICISSC 2026](certs/icissc-2026-peer-reviewer-certificate.jpeg) — 1 each  
 - AMIA 2027 Amplify Informatics Conference — 4  
 - CARES 2027 (NIT Goa) — 4 · CMT papers 145, 146, 175, 332  
 
-Training: Nature Masterclasses *Focus on Peer Review*; Elsevier Researcher Academy (2026).
+Training: Nature Masterclasses [*Focus on Peer Review*](certs/nature-masterclasses-focus-on-peer-review.pdf); Elsevier Researcher Academy [*Fundamentals of peer review*](certs/elsevier-fundamentals-of-peer-review.pdf) (8h) and [*Generative AI in research evaluation*](certs/elsevier-generative-ai-research-evaluation.pdf) (2026).
 
 ---
 
