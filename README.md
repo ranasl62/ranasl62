@@ -116,13 +116,14 @@ Roles match publisher author lists. Full formatting on the [personal page](https
 
 ## Peer review service
 
-**27 completed** reviews. **8** are Web of Science (Clarivate) verified on the researcher profile.
+**28 completed** reviews. **8** are Web of Science (Clarivate) verified on the researcher profile.
 
 - *Frontiers in Radiology* (AI in Radiology) — 1 · ms#2062989  
 - *Biomedical Physics &amp; Engineering Express* (IOP) — 3 · Clarivate Vovoxjz4, fYL4oLXU, TYwFtCpm  
 - *PLOS ONE* — 3 · Clarivate k2QCAslj, mCZNwOXY + PLOS source  
 - *Journal of Medical Internet Research* / JMIR — 3 · ms#116115, ms#117058, ms#118701 · Clarivate FlrH7boG · AI in intracerebral hemorrhage (validation &amp; clinical translation)  
 - *Machine Learning: Health* (IOP) — 2 · ms# MLHEALTH-100225 · Clarivate OJXHjYRS  
+- *IEEE Open Journal of Engineering in Medicine and Biology* (OJ-EMB) — 1 · ms# OJEMB-00285-2026 · Editor thank-you · acute vascular occlusion segmentation  
 - *Drug Discovery Today* (Elsevier) — 1 · ms# DRUDIS-D-26-00320 · Editor-in-Chief thank-you  
 - *Journal of Experimental and Theoretical Artificial Intelligence* — 1 · Clarivate U7sarx68  
 - *Journal of Robotics and Intelligent Systems* — 1  
