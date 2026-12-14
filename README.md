@@ -121,7 +121,7 @@ Roles match publisher author lists. Full formatting on the [personal page](https
 - *Frontiers in Radiology* (AI in Radiology) — 1 · ms#2062989  
 - *Biomedical Physics &amp; Engineering Express* (IOP) — 3 · Clarivate Vovoxjz4, fYL4oLXU, TYwFtCpm  
 - *PLOS ONE* — 3 · Clarivate k2QCAslj, mCZNwOXY + PLOS source  
-- *Journal of Medical Internet Research* / JMIR — 3 · ms#116115, ms#117058 · Clarivate FlrH7boG  
+- *Journal of Medical Internet Research* / JMIR — 3 · ms#116115, ms#117058, ms#118701 · Clarivate FlrH7boG · AI in intracerebral hemorrhage (validation &amp; clinical translation)  
 - *Machine Learning: Health* (IOP) — 2 · ms# MLHEALTH-100225 · Clarivate OJXHjYRS  
 - *Drug Discovery Today* (Elsevier) — 1 · ms# DRUDIS-D-26-00320 · Editor-in-Chief thank-you  
 - *Journal of Experimental and Theoretical Artificial Intelligence* — 1 · Clarivate U7sarx68  
