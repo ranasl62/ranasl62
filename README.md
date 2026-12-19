@@ -126,7 +126,7 @@ Roles match publisher author lists. Full formatting on the [personal page](https
 - *Machine Learning: Health* (IOP) — 2 · ms# MLHEALTH-100225 · Clarivate OJXHjYRS  
 - *IEEE Open Journal of Engineering in Medicine and Biology* (OJ-EMB) — 1 · ms# OJEMB-00285-2026 · Editor thank-you · acute vascular occlusion segmentation  
 - *Drug Discovery Today* (Elsevier) — 1 · ms# DRUDIS-D-26-00320 · Editor-in-Chief thank-you  
-- *Journal of Experimental and Theoretical Artificial Intelligence* — 1 · Clarivate U7sarx68  
+- *Journal of Experimental and Theoretical Artificial Intelligence* (Taylor &amp; Francis) — 1 · ms# TETA-2026-3350 · Clarivate U7sarx68 · explainable medical-image CAM  
 - *Journal of Robotics and Intelligent Systems* — 1  
 - *International Journal of Public Health Practice and Promotion* — 1  
 - HIS 2026 · aiHealth 2026 · [ICISSC 2026](certs/icissc-2026-peer-reviewer-certificate.jpeg) — 1 each  
