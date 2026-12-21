@@ -111,6 +111,7 @@ Roles match publisher author lists. Full formatting on the [personal page](https
 | Co-author | Fabric defect detection (XAI) | RTIP2R 2025 |
 | Co-author | Alzheimer’s multimodal brain imaging | ICEFronT 2026 · *accepted, conference held; proceedings forthcoming* |
 | Co-author | Diabetic retinopathy, custom CNN and transfer learning | *accepted, conference held; proceedings forthcoming* |
+| Co-author | Explainable hybrid CNN + GNN for multispectral chest X-ray | *Emerging Science Journal* · *accepted with minor revision; APC paid; Vol. 11 Issue 2 forthcoming* |
 | Lead author | EHR early detection &amp; clinical risk (book) | ISBN 978-984-29284-1-3 |
 
 *Under review (not yet published):* CNN/GNN brain-tumor MRI (Elsevier *Healthcare Analytics*).
