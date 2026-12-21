@@ -104,6 +104,7 @@ Roles match publisher author lists. Full formatting on the [personal page](https
 | Co-author | Diabetic retinopathy ensemble classification | IEEE ICARC 2026 · [doi](https://doi.org/10.1109/ICARC68737.2026.11453518) |
 | Co-author | Alzheimer’s stage classification (transfer learning) | IEEE AISEI 2026 · [doi](https://doi.org/10.1109/AISEI68628.2026.11572889) |
 | Co-author | Hybrid ViT–CNN for GI endoscopy | IEEE AISEI 2026 · [doi](https://doi.org/10.1109/AISEI68628.2026.11572866) |
+| Co-author | Early brain glioma grade classification (clinical + mutation features) | IEEE QPAIN 2026 · [doi](https://doi.org/10.1109/QPAIN69676.2026.11546282) |
 | Co-author | Life-jacket detection (YOLOv8) | EAI *AI and Robotics* 2025 · [doi](https://doi.org/10.4108/airo.9785) |
 | Co-author | AI/ML in drug discovery (systematic review) | IEEE ICSSAS 2025 · [doi](https://doi.org/10.1109/ICSSAS66150.2025.11081368) |
 | Co-author | Jute-leaf disease CNNs + interpretability | IEEE ICSADL 2026 · [doi](https://doi.org/10.1109/ICSADL67539.2026.11451802) |
